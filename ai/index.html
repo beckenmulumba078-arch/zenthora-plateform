@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZENTHORA AI</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: white;
+}
+
+header {
+    padding: 22px;
+    background: #0d2039;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #38aaff;
+    letter-spacing: 2px;
+}
+
+header span {
+    color: #9eb9d5;
+    font-size: 13px;
+}
+
+main {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+h1 span {
+    color: #38aaff;
+}
+
+.subtitle {
+    color: #b5c5d8;
+    line-height: 1.7;
+}
+
+.chat {
+    margin-top: 45px;
+    background: #102944;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+textarea {
+    width: 100%;
+    height: 110px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #34516e;
+    background: #071426;
+    color: white;
+    font-size: 16px;
+    resize: vertical;
+}
+
+button {
+    margin-top: 15px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    background: #168cff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0870d0;
+}
+
+#response {
+    margin-top: 20px;
+    padding: 15px;
+    background: #071426;
+    border-radius: 10px;
+    text-align: left;
+    line-height: 1.6;
+    display: none;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #8fa8c2;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ZENTHORA</div>
+    <span>ARTIFICIAL INTELLIGENCE</span>
+</header>
+
+<main>
+
+    <h1>Meet <span>ZENTHORA AI</span></h1>
+
+    <p class="subtitle">
+        Your intelligent digital assistant.
+        Explore ideas, ask questions and discover
+        new possibilities with artificial intelligence.
+    </p>
+
+    <div class="chat">
+
+        <h2>How can I help you today?</h2>
+
+        <textarea id="question"
+        placeholder="Écrivez votre question ici..."></textarea>
+
+        <br>
+
+        <button onclick="sendQuestion()">
+            Envoyer ma question
+        </button>
+
+        <div id="response"></div>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 ZENTHORA AI. All Rights Reserved.
+    <br><br>
+    Innovation Without Borders.
+</footer>
+
+<script>
+function sendQuestion() {
+    const question = document.getElementById("question").value.trim();
+    const response = document.getElementById("response");
+
+    if (question === "") {
+        alert("Veuillez écrire une question.");
+        return;
+    }
+
+    response.style.display = "block";
+    response.innerHTML =
+        "<strong>Bienvenue sur ZENTHORA AI !</strong><br>" +
+        "Votre question a été saisie avec succès. " +
+        "Notre intelligence artificielle sera connectée " +
+        "dans une prochaine étape.";
+}
+</script>
+
+</body>
+          </html>
