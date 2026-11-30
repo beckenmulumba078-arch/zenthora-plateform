@@ -19,7 +19,6 @@ function App() {
         <h1 style={{color: "#38a5ff", letterSpacing: "4px"}}>
           ZENTHORA
         </h1>
-
         <span>Innovation • Technology • Future</span>
       </header>
 
