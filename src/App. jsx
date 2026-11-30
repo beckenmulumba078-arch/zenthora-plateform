@@ -1,26 +1,69 @@
-import React from 'react'
+import React from "react";
 
 function App() {
   return (
-    <div>
-      <header>
-        <h1>ZENTHORA</h1>
-        <p>Building the future through technology.</p>
+    <div style={{
+      background: "#080d1a",
+      color: "white",
+      minHeight: "100vh",
+      fontFamily: "Arial, sans-serif"
+    }}>
+
+      <header style={{
+        padding: "25px 8%",
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
+        borderBottom: "1px solid #26334d"
+      }}>
+        <h1 style={{color: "#38a5ff", letterSpacing: "4px"}}>
+          ZENTHORA
+        </h1>
+
+        <span>Innovation • Technology • Future</span>
       </header>
 
-      <main>
-        <h2>Welcome to ZENTHORA</h2>
-        <p>
-          A new generation of technology, innovation and digital solutions.
+      <main style={{
+        textAlign: "center",
+        padding: "120px 20px"
+      }}>
+        <h2 style={{fontSize: "48px"}}>
+          Building Tomorrow's Technology
+        </h2>
+
+        <p style={{
+          color: "#aab7cc",
+          fontSize: "19px",
+          maxWidth: "650px",
+          margin: "25px auto"
+        }}>
+          ZENTHORA is an international technology company
+          focused on artificial intelligence, digital innovation
+          and next-generation solutions.
         </p>
-        <button>Discover our vision</button>
+
+        <button style={{
+          background: "#1688ff",
+          color: "white",
+          padding: "16px 35px",
+          border: "none",
+          borderRadius: "8px",
+          fontSize: "17px"
+        }}>
+          Discover ZENTHORA
+        </button>
       </main>
 
-      <footer>
+      <footer style={{
+        textAlign: "center",
+        padding: "30px",
+        color: "#8290a8"
+      }}>
         © 2026 ZENTHORA. All rights reserved.
       </footer>
+
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
